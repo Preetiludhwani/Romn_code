@@ -1,4 +1,3 @@
-```python
 import streamlit as st
 
 from lexer import tokenize
@@ -77,4 +76,3 @@ if st.button("🚀 Compile Code", type="primary"):
 
 st.divider()
 st.caption("Roman Code Compiler | Roman Urdu Programming Language")
-```
